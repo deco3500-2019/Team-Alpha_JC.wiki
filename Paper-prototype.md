@@ -38,6 +38,7 @@ This page enables people review their electricity by rooms. It shows the layout 
 This page is to summarize individuals’ contribution to their city, their family and the earth. People who make huge contribution will get a badge after a time period, showing next to their names. 
 
 ## Sitemap
+![Imgur](https://i.imgur.com/Wbehgvy.png)
 There are 6 pages that users can interact with, including home page, electricity consumption page, cost on electricity page, carbon footprint page, review by room page and individual contribution page. Their relation has been shown below.
 
 ## Task flow
