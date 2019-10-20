@@ -13,3 +13,18 @@
 
 ## Further plan
   Our further plan is that we will keep doing the user research to make sure which function they expect to have and which emoji are make sense to them. We are also plan to do the paper prototype to get feedback from our target users so that we can improve it.
+
+# Week11 Stand-up
+  During the week 11 stand-up, there are different idea in our group about the idea. There are two idea in our group, one idea is that keep using the emoji to do the project since it is the sale point and another idea is give it up since users showed different understanding for different emoji. We decide to develop the A/B test.
+
+## Achievement
+  We have done the paper prototype this week, we got several feedbacks and trying to improve our idea. Due to the different opinions, we ran another research and we also come up with a different design which give up the emoji.
+
+   The new design uses the different status of the icon to show the status of equipment. That is the TV icon shakes to show the TV is stand by, if the icon is colorful, the TV is running, if the TV icon is grey, that shows the TV has been switch off. Users can change the status by clicking the icon.
+
+## Concern
+  How to present the project is our big concern, we have two options, they are Unity and webpage. We are also need to consider how to run the A/B test since there are less time.
+
+## Further work
+  We need to start to develop both two high fidelity prototype so that we can do the A/B test and we need to decide which method will be used to present our design. After the discussion after the stand-up, we decide to use the webpage to present it since we can have two area in the webpage, the left of the webpage can show the scene of the living room and the right of the webpage can be the interface of the Vishome. 
+
