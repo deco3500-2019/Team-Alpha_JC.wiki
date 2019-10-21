@@ -1,5 +1,10 @@
 # Overview
 Different from paper prototype, high-fidelity prototype allows us to vividly show interactive process between users and the product. Meanwhile, as most feedback we got from last prototype are positive, we didn't make too many changes on high-fidelity one. Therefore, in this session, we pay much more attention to designed interactions between users and the product, which are hard to be displayed in paper prototype. 
+# Preparation
+- People: Two people will conduct the prototype testing. One person is the facilitator, anther one will be the observer and be responsible for recording.
+- Device: makeymakey, computer, recorder, pen, paper
+- Test plan
+- Interview question
 
 # Testing plan
 Task:
@@ -14,12 +19,13 @@ Task:
 9. Check a light's current status.
 10. Go to "individual contribution" page.
 
-Questions:
+# Questions:
 1. Is there anything confused you?
 2. What do you think of the style?
 3. Which type of data can help you to understand your energy use?
-4. 
+4. Which feature do you like most or do you think is useful?
+5. Any suggestion for improvement?
 
+Results:
+We have interviewed four people and asked two tutors for feedback. All of them have provided some practical advice. In stead of asking them to directly do tasks, we asked participants to have at look at each page first. They are encouraged to talk about their opinion and suggestions anytime.
 
-we have interviewed four people for feedback. In stead of asking them to do tasks, we asked participants to have at look at each page first and encourage them to talk about their opinion and suggestions.
-# Aims:
