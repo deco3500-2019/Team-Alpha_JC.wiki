@@ -22,6 +22,7 @@ High fidelity prototype
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/High-Fidelity-Prototype
 
 ## Summary
+need to be updated....
 
 ## Team
 
@@ -29,10 +30,9 @@ https://github.com/deco3500-2019/Team-Alpha_JC/wiki/High-Fidelity-Prototype
 Jacqueline is in her last semester, doing master degree of Interaction Design. In this project, she researched on how to magnify impacts of data visualization on energy saving behaviour, prepared for paper prototype and conducted user testing with Carmen, worked on part of high-fidelity prototype in Unity, designed poster and brochure for final showcase.
 
 #### Carmen
+need to be updated....
 
 ## Reference
-
-# Reference
 Dam, S. S. van, Bakker, C. A., & Hal, J. D. M. van. (2010). Home energy monitors: Impact over the medium-term. Building Research & Information, 38(5), 458–469. https://doi.org/10.1080/09613218.2010.494832
 
 Sony, M., & Nandakumar, M. (2018). A qualitative study on electricity energy-saving behaviour. Management of Environmental Quality; Bradford, 29(5), 961–977. http://dx.doi.org.ezproxy.library.uq.edu.au/10.1108/MEQ-02-2018-0031
