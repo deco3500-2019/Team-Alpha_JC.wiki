@@ -10,7 +10,7 @@
 
 ### Prototype Two
 - [Hight Fidelity Prototype](https://github.com/deco3500-2019/Team-Alpha_JC.wiki.git)
-- Evaluation
+- [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC.wiki.git)
 
 ### Prototype three
 
