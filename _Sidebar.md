@@ -4,11 +4,11 @@
 - [Stand-ups](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Stand-up)
 
 ### Further Research
-- [Further Research](https://github.com/deco3500-2019/Team-Alpha_JC.wiki.git)
+- [Further Research](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Further-Research)
 
 ### Prototype One
 - [Paper Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Paper-prototype)
-- [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC.wiki.git)
+- [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation)
 
 ### Prototype Two
 - [Hight Fidelity Prototype](https://github.com/deco3500-2019/Team-Alpha_JC.wiki.git)
