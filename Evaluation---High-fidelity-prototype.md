@@ -26,6 +26,6 @@ Task:
 4. Which feature do you like most or do you think is useful?
 5. Any suggestion for improvement?
 
-Results:
+# Results:
 We have interviewed four people and asked two tutors for feedback. All of them have provided some practical advice. In stead of asking them to directly do tasks, we asked participants to have at look at each page first. They are encouraged to talk about their opinion and suggestions anytime.
-
+We are suggested to use a pad to do user test in the showcase，allowing people have the experience of using the product as they do in the real case scenario. Another tutor suggested that the homepage, cost and review by room page should be further refined
