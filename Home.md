@@ -4,13 +4,14 @@ Hi, this repository is showcasing the design process of VisHome, an electricity 
 ![Imgur](https://i.imgur.com/R4s1DUi.jpg)
 ## Brochure
 ![Imgur](https://i.imgur.com/r02JN2V.jpg)
+## Overview of design process
+https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Design-process-overview
+
 ## Link To Project Proposal
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Proposal
 
 ## Link to Process
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki
-
-
 
 ## Link to Working Prototype, Promotional Material, and Documentation  
 
