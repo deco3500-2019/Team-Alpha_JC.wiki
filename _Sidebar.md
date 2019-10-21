@@ -1,5 +1,5 @@
 ### Project proposal
-- https://github.com/deco3500-2019/Team-Alpha_JC.wiki.git
+- [Project Proposal](https://github.com/deco3500-2019/Team-Alpha_JC.wiki.git)
 ### Stand-ups
 
 ### Further Research
