@@ -1,0 +1,34 @@
+# Design process overview 
+
+## Problem space
+Lack of energy is a problem people facing, reducing energy waste is what we can do. The research shows that there are lots of electrical energy waste caused by the equipment standby which people are not realized. Showing people the energy consumption feedback and cost can reduce energy consumption. Vishome is a system which can provide people the feedback and cost, it will also show people the status of the equipment in their home so that they can make better decisions in energy saving.
+
+## Solution
+
+The system provide kinds of information about the energy consumption to others, users can view the energy consumption of individual equipment whole day, users can also view the weekly, monthly and yearly energy consumption, besides, users can also view the energy consumption of every room in the home. To help users better understand how the energy waste impact on their lives and encourage them to reduce energy waste, it will also show them the energy they saved can light a lamp for a period, and also have the function of the wish list, and the CO2.
+
+## Design process
+
+### Initial research 
+
+At the beginning of the project, we did the research on energy consumption and the smart home area. Through the research, we found that the energy consumption problem existing in people’s daily life is energy waste. Through the research, we found the energy waste usually happened in the standby equipment which users think they are switch off and should not consume the energy. Most people would like to reduce energy waste, however, they don’t know how to reduce it. The research also shows that people's energy consumption will be reduced if people could receive energy consumption feedback. We also conducted the interview with our target users so that we can learn what kinds of feedback they are expected and if it can encourage them to reduce the energy waste.
+
+Based on the research, we decided to design a system that can provide information about their energy consumption of the equipment and status, and our goal is that encourage people to save energy.
+
+### Initial design
+We planned to design the system for two main functions. One of the function is that provide the energy consumption information to users so that they can learn which equipment consuming most energy, another function is that people can control the equipment through the system, we will show the status of the equipment to users, if there are any equipment users forget to switch off, they can switch it off through the system.
+
+The interface will be simple and direct so that it will not cause a heavy workload to users. There are five pages in the system. Four pages provide the individual equipment energy consumption, cost, and energy consumption weekly, monthly and year, the energy consumption in every room. 
+
+### Iterations
+
+To evaluate the design, we used the interview and the TAM to test if the design is reasonable.
+
+The first evaluation gave us some positive feedback that the information the system provided is useful for users and the result of the TAM achieves our expectations. The issue we faced is that there are several functions confuse users such as the CO2 page and the marking equipment function. People can’t understand why these functions exist in the system. 
+
+Through the result of the evaluation, we improve our design and also design another high fidelity prototype.
+
+### Second prototype
+
+After analyzing the result, we had another prototype to be tested. In this version, we change several icons so that it can help users to understand it better. We also delete some function which doesn’t make sense to users. We also do the evaluation to this version, the result shows that users can understand most icons for the high-fidelity prototype, they like the functions that can view the cost on equipment by every room since it shows them the how the energy waste more directly. Users said the information on the cost of energy and energy consumption is too much and it causes them to feel tired to read a lot of information.
+
