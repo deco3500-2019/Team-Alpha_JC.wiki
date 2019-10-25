@@ -15,6 +15,8 @@
 - [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation---High-fidelity-prototype)
 
 ### Prototype three
+- [Final Prototype]()
+- [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation-Showcase)
 
 ### Summary
 - [Summary of Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Prototype-summary)
