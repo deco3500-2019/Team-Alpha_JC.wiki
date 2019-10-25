@@ -9,4 +9,4 @@ Based on last prototype session, we have made some changes in our design.
 ![Imgur](https://i.imgur.com/kuaHUi6.png)
 ![Imgur](https://i.imgur.com/4rB3l9S.png)
 
-Other pages are kept as the same as before. https://github.com/deco3500-2019/Team-Alpha_JC/wiki/High-Fidelity-Prototype
+Other pages are kept as the same as before. 
