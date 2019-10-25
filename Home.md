@@ -26,9 +26,7 @@ https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Further-Research
 ## Showcase
 [Design]
 
-[Feedback]
-
-[Evaluation]
+[Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation-Showcase)
 
 ## Stand-ups
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Stand-up
