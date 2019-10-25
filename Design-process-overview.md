@@ -32,3 +32,14 @@ Through the result of the evaluation, we improve our design and also design anot
 
 After analyzing the result, we had another prototype to be tested. In this version, we change several icons so that it can help users to understand it better. We also delete some function which doesn’t make sense to users. We also do the evaluation to this version, the result shows that users can understand most icons for the high-fidelity prototype, they like the functions that can view the cost on equipment by every room since it shows them the how the energy waste more directly. Users said the information on the cost of energy and energy consumption is too much and it causes them to feel tired to read a lot of information.
 
+### Iterations
+To evaluate the second prototype, we asked participants to go through whole pages and interview them for the feedback and suggestions. 
+
+The feedback we got is that the room page is the most attractive page to users and they think this page is helpful for them to manage their energy consumption plan and it also can help them to discuss how the energy waste happened. The system is that the function of the homepage cannot clearly give users the information that how much energy and cost they exactly saved or used. We also got the feedback that the information in the cost and consumption pages is too much and it causes the heavy workload.
+
+Base on the feedback we got, we developed the next prototype.
+
+### Showcase
+The prototype in the showcase keeps similar function and layout, base on the feedback we got from the last evaluation, we changed several functions on the homepage and the room page. In this version, we add the function that people can view how many hours one equipment used the whole day. We also add information about how many costs people saved by switch the equipment off on the homepage. In the room page, users can view how long they keep the lamp lighting, and it will remind people of switching it off if it keeps lighting for a long period. 
+
+There were two main feedback we got from the showcase session. The first one is that the information on the consumption page and the cost page looks so similar, it is better to combine these two types of information on one page since the contents are also similar. The second one is that the footprint page confuses users since people who never heard this word cannot understand the meaning of this page.
