@@ -14,11 +14,11 @@ https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Proposal
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Further-Research
 
 ## Paper prototype
-Design[https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Paper-prototype]
-Evaluation[https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation---Paper-Prototype]
+[Design](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Paper-prototype)
+[Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation---Paper-Prototype)
 
 ##High fidelity prototype
-https://github.com/deco3500-2019/Team-Alpha_JC/wiki/High-Fidelity-Prototype
+[Design](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/High-Fidelity-Prototype)
 
 # Showcase
 
