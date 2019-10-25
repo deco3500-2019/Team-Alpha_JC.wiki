@@ -20,9 +20,15 @@ https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Further-Research
 
 ## High fidelity prototype
 [Design](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/High-Fidelity-Prototype)
+
 [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation---High-fidelity-prototype)
 
 # Showcase
+[Design]
+
+[Feedback]
+
+[Evaluation]
 
 # Stand-ups
 
