@@ -20,7 +20,7 @@
 
 ### Summary
 - [Summary of Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Prototype-summary)
-- [Future work] ()
+- [Future work](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Future-Work)
 
 ### Document
 - [Poster and Brochure](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Poster-and-Brochure)
