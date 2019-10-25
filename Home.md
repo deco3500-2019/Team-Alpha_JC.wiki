@@ -4,6 +4,10 @@ Hi, this repository is showcasing the design process of VisHome, an electricity 
 ![Imgur](https://i.imgur.com/R4s1DUi.jpg)
 ## Brochure
 ![Imgur](https://i.imgur.com/r02JN2V.jpg)
+
+## Summary
+
+
 ## Overview of design process
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Design-process-overview
 
@@ -30,9 +34,6 @@ https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Further-Research
 
 ## Stand-ups
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Stand-up
-
-## Summary
-need to be updated....
 
 ## Future Work
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Future-Work
