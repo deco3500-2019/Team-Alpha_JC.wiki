@@ -20,4 +20,4 @@ A participant have mentioned that the sentence shown in this page as a notificat
 We didn't delete this page, even though one participant thought it's not useful for her.
 
 ![Imgur](https://i.imgur.com/bu5JMDI.png)
-This page is quite controversial. Some people worried if this device can recognise individuals.
+This page is quite controversial. Some people worried if this device can recognise individuals, but we think it can be achieve when using it in a smart home in the future, and when compared with other family members, people might be motivated and encouraged to maintain good behaviour.
