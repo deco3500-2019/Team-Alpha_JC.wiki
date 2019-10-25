@@ -10,9 +10,7 @@ https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Design-process-overview
 ## Link To Project Proposal
 https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Proposal
 
-## Link to Process
-https://github.com/deco3500-2019/Team-Alpha_JC/wiki
-
+## Further research
 ## Link to Working Prototype, Promotional Material, and Documentation  
 
 Paper prototype
