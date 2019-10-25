@@ -5,12 +5,13 @@
 - [Summary](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Summary)
 
 ### Overview
-- [Overview]()
-### Stand-ups
-- [Stand-ups](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Stand-up)
+- [Overview](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Design-process-overview)
 
 ### Further Research
 - [Further Research](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Further-Research)
+
+### Stand-ups
+- [Stand-ups](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Stand-up)
 
 ### Prototype One
 - [Paper Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Paper-prototype)
