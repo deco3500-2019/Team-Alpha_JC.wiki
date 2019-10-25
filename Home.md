@@ -39,7 +39,7 @@ need to be updated....
 Jacqueline is in her last semester, doing master degree of Interaction Design. In this project, she researched on how to magnify impacts of data visualization on energy saving behaviour, prepared for paper prototype and conducted user testing with Carmen, worked on part of high-fidelity prototype in Unity, designed poster and brochure for final showcase.
 
 #### Carmen
-need to be updated....
+Carmen is also the last semester and her major is the interaction desin. In this project, she did the initial research about the form of presenting the data and also did the paper research on the information which can motivate users to reduce energy waste. She conducted user testing with Jacqueline and also work on part of high fidelity prototype.
 
 ## Reference
 Dam, S. S. van, Bakker, C. A., & Hal, J. D. M. van. (2010). Home energy monitors: Impact over the medium-term. Building Research & Information, 38(5), 458–469. https://doi.org/10.1080/09613218.2010.494832
