@@ -24,6 +24,8 @@
 ### Prototype three
 - [Final Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Prototype-showcase)
 - [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation-Showcase)
+
+### Summary of Prototype
 - [Summary of Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Prototype-summary)
 
 ### Future work
