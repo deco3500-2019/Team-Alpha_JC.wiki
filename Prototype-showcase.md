@@ -10,3 +10,15 @@ Based on last prototype session, we have made some changes in our design.
 ![Imgur](https://i.imgur.com/4rB3l9S.png)
 
 Other pages are kept as the same as before. 
+
+![Imgur](https://i.imgur.com/qjN8GtI.png)
+
+![Imgur](https://i.imgur.com/dJWyz6m.png)
+
+![Imgur](https://i.imgur.com/vxN3ACN.png)
+
+![Imgur](https://i.imgur.com/JLzHWra.png)
+
+![Imgur](https://i.imgur.com/hGJBruD.png)
+
+![Imgur](https://i.imgur.com/bu5JMDI.png)
