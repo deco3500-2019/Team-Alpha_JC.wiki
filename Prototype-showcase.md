@@ -15,9 +15,9 @@ Other pages are kept as the same as before.
 
 ![Imgur](https://i.imgur.com/dJWyz6m.png)
 
-![Imgur](https://i.imgur.com/vxN3ACN.png)
+![Imgur](https://i.imgur.com/pKZMxsa.png)
 
-![Imgur](https://i.imgur.com/JLzHWra.png)
+![Imgur](https://i.imgur.com/GleGn3F.png)
 
 ![Imgur](https://i.imgur.com/hGJBruD.png)
 
