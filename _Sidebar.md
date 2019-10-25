@@ -1,5 +1,11 @@
 ### Project proposal
 - [Project Proposal](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Proposal)
+
+### Summary
+- [Summary](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Summary)
+
+### Overview
+- [Overview]()
 ### Stand-ups
 - [Stand-ups](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Stand-up)
 
@@ -17,9 +23,9 @@
 ### Prototype three
 - [Final Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Prototype-showcase)
 - [Evaluation](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Evaluation-Showcase)
-
-### Summary
 - [Summary of Prototype](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Prototype-summary)
+
+### Future work
 - [Future work](https://github.com/deco3500-2019/Team-Alpha_JC/wiki/Future-Work)
 
 ### Document
